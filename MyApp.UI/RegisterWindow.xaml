@@ -5,8 +5,29 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:MyApp.UI"
         mc:Ignorable="d"
-        Title="RegisterWindow" Height="450" Width="800">
-    <Grid>
-        
+        Title="Register Window" Height="285" Width="400"
+        FontSize="15"
+        FontFamily="Georgia"
+        >
+    <Grid Margin="20" >
+        <StackPanel >
+            <Label  FontSize="12">
+                <Bold>Username :</Bold>
+            </Label>
+            <TextBox x:Name="UsernameBox"  Foreground="Gray" FontSize="20"
+                     Margin="0,0,0,10"/>
+            <Label  FontSize="12">
+                <Bold>Password :</Bold>
+            </Label>
+            <PasswordBox x:Name="PasswordBox"  Margin="0,0,0,10" FontSize="20"/>
+            <Label  FontSize="12">
+                <Bold>Email :</Bold>
+            </Label>
+            <TextBox x:Name="EmailBox"  Foreground="Gray" FontSize="20"
+                      Margin="0,0,0,10"/>
+
+            <Button Content="‌Register" Click="btnRegister_Click" FontSize="20" Margin="4"/>
+        </StackPanel>
     </Grid>
+
 </Window>
