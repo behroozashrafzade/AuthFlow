@@ -5,15 +5,18 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:MyApp.UI"
         mc:Ignorable="d"
-        Title="Login Windows" Height="200" Width="300">
+        Title="Login" Height="225" Width="300"
+        FontSize="15"
+        FontFamily="Georgia"
+        >
     <Grid Margin="5">
 <StackPanel>
-    <Label Margin="4"> <Bold>Username :</Bold></Label>
-    <TextBox x:Name="UsernameBox"  Margin="0,0,0,4"/>
-    <Label Margin="4"><Bold>Password :</Bold></Label>
-            <PasswordBox x:Name="PasswordBox" Margin="0,0,0,4"/>
-    <Button Content="Login" Click="ButtonBase_OnClick" Margin="4"/>
-    <Button Content="Register" Click="ButtonRegister_OnClick" Margin="4"/>
+            <Label Margin="4"  FontSize="12"> <Bold>Username :</Bold></Label>
+            <TextBox x:Name="UsernameBox"  Margin="0,0,0,4" FontSize="20"/>
+            <Label Margin="4"  FontSize="12"><Bold>Password :</Bold></Label>
+            <PasswordBox x:Name="PasswordBox" Margin="0,0,0,4" FontSize="20"/>
+            <Button Content="Login" Click="ButtonBase_OnClick" Margin="0,4,0,4" FontSize="20" />
+            <Button Content="Register" Click="ButtonRegister_OnClick" Margin="0,4,0,4" FontSize="20"/>
 
 </StackPanel>
 

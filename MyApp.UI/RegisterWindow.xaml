@@ -5,11 +5,11 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:MyApp.UI"
         mc:Ignorable="d"
-        Title="Register Window" Height="285" Width="400"
+        Title="Register" Height="285" Width="400"
         FontSize="15"
         FontFamily="Georgia"
         >
-    <Grid Margin="20" >
+    <Grid Margin="5" >
         <StackPanel >
             <Label  FontSize="12">
                 <Bold>Username :</Bold>
