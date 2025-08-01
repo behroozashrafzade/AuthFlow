@@ -1,6 +1,6 @@
 ﻿
 
-namespace MyApp.Domain.Result
+namespace MyApp.Domain.modelsResult
 {
     public class Result
     {
