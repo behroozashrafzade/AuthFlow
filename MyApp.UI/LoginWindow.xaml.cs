@@ -52,7 +52,11 @@ namespace MyApp.UI
 
         private void ButtonRegister_OnClick(object sender, RoutedEventArgs e)
         {
-            throw new NotImplementedException();
+            
+            var registerWindow = new RegisterWindow();
+            registerWindow.Show();
+            this.Close();
+            
         }
     }
 }
