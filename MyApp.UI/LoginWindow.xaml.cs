@@ -48,6 +48,12 @@ namespace MyApp.UI
                 MessageBox.Show(result.Error);
             }
         }
+
+
+        private void ButtonRegister_OnClick(object sender, RoutedEventArgs e)
+        {
+            throw new NotImplementedException();
+        }
     }
 }
 

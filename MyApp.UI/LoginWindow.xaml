@@ -5,12 +5,13 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:MyApp.UI"
         mc:Ignorable="d"
-        Title="Login Windows" Height="150" Width="400">
+        Title="Login Windows" Height="170" Width="400">
     <Grid Margin="20">
 <StackPanel>
     <TextBox x:Name="UsernameBox"  Margin="0,0,0,10"/>
     <PasswordBox x:Name="PasswordBox" Margin="0,0,0,10"/>
-    <Button Content="Login" Click="ButtonBase_OnClick"/>
+    <Button Content="Login" Click="ButtonBase_OnClick" Margin="4"/>
+    <Button Content="Register" Click="ButtonRegister_OnClick" Margin="4"/>
 
 </StackPanel>
 
