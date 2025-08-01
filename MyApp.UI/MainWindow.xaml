@@ -5,8 +5,20 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:MyApp.UI"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="User panel" Height="200" Width="250">
     <Grid>
-        
+        <StackPanel>
+
+
+
+
+            <Button Content="Edit information" Click="BtnEdit_OnClick" Margin="0,4,0,4" FontSize="20" Width="200" />
+            <Button Content="Delete User" Click="BtnDel_OnClick" Margin="0,4,0,4" FontSize="20" Width="200"  />
+            <Button Content="Exists User" Click="btnExists_OnClick" Margin="0,4,0,4" FontSize="20"  Width="200" />
+            <Button Content="Exit Account" Click="BtnExit_OnClick" Margin="0,4,0,4" FontSize="20" Width="200"  />
+
+        </StackPanel>
+
+
     </Grid>
 </Window>
