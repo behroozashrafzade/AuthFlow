@@ -41,6 +41,11 @@ namespace MyApp.UI
             if (result.IsSuccess)
             {
                 MessageBox.Show("Successful login!");
+
+                var mainWindow = new MainWindow();
+                mainWindow.Show();
+                this.Close();
+
                
             }
             else
