@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace MyApp.Application
 {
-    public class Services
+    public class UserService
     {
 
     }
