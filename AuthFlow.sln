@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.12.35527.113 d17.12
+VisualStudioVersion = 17.12.35527.113
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyApp.UI", "MyApp.UI\MyApp.UI.csproj", "{298BA40C-C2AD-4B0B-A1B7-69534918CB90}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyApp.Domain", "MyApp.Domain\MyApp.Domain.csproj", "{180035F2-7544-41A9-B70E-6706BE5B064C}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyApp.Infrastructure", "MyApp.Infrastructure\MyApp.Infrastructure.csproj", "{A5756D3D-17DF-4E03-A7EF-25DECC2933CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyApp.Mobile", "MyApp.Mobile\MyApp.Mobile.csproj", "{939DAD7A-BAD0-45ED-8E34-6B052425EBF6}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{A5756D3D-17DF-4E03-A7EF-25DECC2933CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A5756D3D-17DF-4E03-A7EF-25DECC2933CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A5756D3D-17DF-4E03-A7EF-25DECC2933CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{939DAD7A-BAD0-45ED-8E34-6B052425EBF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{939DAD7A-BAD0-45ED-8E34-6B052425EBF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{939DAD7A-BAD0-45ED-8E34-6B052425EBF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{939DAD7A-BAD0-45ED-8E34-6B052425EBF6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
