@@ -1,8 +1,13 @@
-﻿namespace MyApp.Domain;
+﻿using MyApp.Domain.modelsResult;
+
+namespace MyApp.Domain;
 
 public interface IUserRepository
 {
-    User GetByUsername(string  username);
-    void Add(User  user);
+    Result<User> GetByUsername(string  username);
+    Result Add(User  user);
+    Result Update(User user);
+    Result Delete(User user);
+    Result<bool> Exists(string username);
 
 }
