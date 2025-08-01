@@ -23,7 +23,7 @@ namespace MyApp.UI
             var services = new ServiceCollection();
 
             services.AddDbContext<AppDbContext>(options =>
-                options.UseNpgsql("your_connection_string_here"));
+                options.UseNpgsql(@"Server=localhost;Port=5432;Userid=postgres;Password=postgresql;Pooling=true;Minimum Pool Size=10;Maximum Pool Size=100;Timeout=60;Database=AuthFlow;"));
 
             services.AddScoped<IUserRepository, UserRepository>();
             services.AddScoped<IUserService, UserService>();
